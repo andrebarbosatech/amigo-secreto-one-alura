@@ -50,7 +50,3 @@ Este projeto é uma aplicação web simples para organizar um jogo de Amigo Secr
 ## Contribuições
 
 Seja bem-vindo! Contribua! Sinta-se à vontade para abrir issues ou enviar pull requests.
-
----
-
-**Divirta-se organizando seu Amigo Secreto!** 🎉
